@@ -307,7 +307,9 @@ figcaption { font-size: 1em; color: var(--gris); }
   .nav { display: none; }
   .deck-ready .slide { display: flex; }
   .stage { container-type: inline-size; width: 100%; height: auto; margin: 0; overflow: visible; }
-  .marque { position: fixed; }
+  /* La marque ne signe que la couverture, comme à l'écran : en position fixe,
+     Chrome la répète sur chaque page, par-dessus le surtitre. */
+  .deck-ready .marque { display: flex; position: absolute; }
   .slide { position: relative; min-height: 56.25vw; break-after: page; aspect-ratio: 16 / 9; }
   .slide:last-child { break-after: auto; }
 }
